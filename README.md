@@ -82,12 +82,6 @@ Clone o repositório:
 git clone <url-do-repositorio>
 ```
 
-Acesse a pasta:
-
-```bash
-cd Projeto-Zapi
-```
-
 Crie e ative um ambiente virtual:
 
 ### Windows
